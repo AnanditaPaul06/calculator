@@ -1,0 +1,54 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #FFF3A3;
+}
+
+header {
+    font-family: "Honk", system-ui;
+    text-align: center;
+    font-size: 40px;
+}
+
+main {
+    width: 450px;
+    margin: 40px auto;
+}
+
+.result {
+    height: 110px;
+    background: #FFFBE6;
+    border-radius: 20px;
+    margin-bottom: 20px;
+}
+
+.cal-body {
+    background: #FFD966;
+    padding: 25px;
+    border-radius: 30px;
+}
+
+.cal-body > div {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.buttons {
+    flex: 1;
+    height: 70px;
+    border-radius: 20px;
+    font-size: 24px;
+}
+
+.numbers {
+    background: #FF7262;
+}
+
+.symbols {
+    background: #FF3EAB;
+}
