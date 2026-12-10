@@ -20,13 +20,26 @@ main {
 }
 
 .result {
+    border:2px solid black;
     height: 110px;
     background: #FFFBE6;
     border-radius: 20px;
     margin-bottom: 20px;
+    
+    padding:2px;
 }
-
+#expression{
+    text-align: end;
+    font-size:30px;
+    color:grey;
+}
+#answer{
+    text-align: end;
+    font-size:50px;
+    color:black;
+}
 .cal-body {
+    border:2px solid black;
     background: #FFD966;
     padding: 25px;
     border-radius: 30px;
@@ -43,6 +56,9 @@ main {
     height: 70px;
     border-radius: 20px;
     font-size: 24px;
+}
+#clear{
+    width: 300px;
 }
 
 .numbers {
