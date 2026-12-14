@@ -38,14 +38,14 @@ main {
     font-size:50px;
     color:black;
 }
-.cal-body {
+#keypad {
     border:2px solid black;
     background: #FFD966;
     padding: 25px;
     border-radius: 30px;
 }
 
-.cal-body > div {
+#keypad > div {
     display: flex;
     gap: 12px;
     margin-bottom: 12px;
